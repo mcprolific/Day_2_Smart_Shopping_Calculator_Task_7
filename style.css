@@ -1,0 +1,41 @@
+* {
+  margin: 0px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* height: 100vh; */
+  display: flex;
+  justify-content: center;
+}
+
+.main {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 5px wheat;
+  text-align: center;
+}
+
+.main p {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 20px;
+}
+
+button {
+  background: blue;
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 50px;
+}
+
+button:hover {
+  background-color: rgb(148, 148, 214);
+  color: yellow;
+}
